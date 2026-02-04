@@ -62,7 +62,7 @@ export const validateJobData = (data) => {
   }
   
   if (!data.status) {
-    errors.status = 'Status is required';
+    errors.status = 'Please select an application status';
   }
   
   if (!data.applicationDate) {

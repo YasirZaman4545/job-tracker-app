@@ -12,7 +12,7 @@ const JobForm = ({ initialData, onSubmit, isEdit = false }) => {
   const [formData, setFormData] = useState({
     company: '',
     jobTitle: '',
-    status: 'Applied',
+    status: '',
     applicationDate: '',
     notes: '',
   });
